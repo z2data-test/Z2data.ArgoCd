@@ -1,0 +1,6 @@
+@GitOpsDemo_HostAddress = http://localhost:5016
+
+GET {{GitOpsDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -7,7 +7,7 @@ app.MapGet("/", () =>
 {
     return Results.Ok(new
     {
-        message = "Welcome to GitOps Demo",
+        message = "Welcome to GitOps Demo Ahmed Zaaza",
         application = "GitOpsDemo",
         version = "1.0"
     });

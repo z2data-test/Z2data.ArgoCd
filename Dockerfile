@@ -35,6 +35,6 @@ COPY --from=build /app/publish .
 # Run as non-root user
 USER app
 
-EXPOSE 8080
+EXPOSE 8081
 
 ENTRYPOINT ["dotnet", "GitOpsDemo.dll"]

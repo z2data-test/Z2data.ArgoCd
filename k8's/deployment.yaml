@@ -17,7 +17,7 @@ spec:
         - name: ghcr-secret
       containers:
         - name: gitops-demo
-          image: ghcr.io/z2data-test/gitops-demo:latest
+          image: ghcr.io/z2data-test/gitops-demo:2560ac3a530a8ac83112d09a6d569bf8989f7fcf
           ports:
             - containerPort: 8080
           env:
